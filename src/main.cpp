@@ -8,6 +8,58 @@
  *============================================================================
  *============================================================================*/
 
+// HHPHC A ,
+// ␃␂TDETAT 000000 B
+// ADCO 022061766149 C
+// OPTARIF HC.. <
+// ISOUSC 60 <
+// HCHC 025334131 \
+// HCHP 060172673 3
+// PTEC HP..  
+// IINST 003 Z
+// IMAX 090 H
+// PAPP 00000 !
+// HHPHC A ,
+// ␃␂TDETAT 000000 B
+// ADCO 022061766149 C
+// OPTARIF HC.. <
+// ISOUSC 60 <
+// HCHC 025334131 \
+// HCHP 060172673 3
+// PTEC HP..  
+// IINST 003 Z
+// IMAX 090 H
+// PAPP 00000 !
+// HHPHC A ,
+// ␃␂TDETAT 000000 B
+// ADCO 022061766149 C
+// OPTARIF HC.. <
+// ISOUSC 60 <
+// HCHC 025334131 \
+// HCHP 060172673 3
+// PTEC HP..  
+// IINST 003 Z
+// IMAX 090 H
+// PAPP 00000 !
+// HHPHC A ,
+// ␃␂TDETAT 000000 B
+// ADCO 022061766149 C
+// OPTARIF HC.. <
+// ISOUSC 60 <
+// HCHC 025334131 \
+// HCHP 060172673 3
+// PTEC HP..  
+// IINST 003 Z
+// IMAX 090 H
+// PAPP 00000 !
+// HHPHC A ,
+// ␃␂TDETAT 000000 B
+// ADCO 022061766149 C
+// OPTARIF HC.. <
+// ISOUSC 60 <
+// HCHC 025334131 \
+
+
 #include <Arduino.h>
 
 // UART2 de l'ESP32
